@@ -1,6 +1,6 @@
-import { useState } from 'react'
+
 import starknetLogo from './assets/starknet-logo.png'
-import viteLogo from '/vite.svg'
+
 import './App.css'
 import { usePrivy } from '@privy-io/react-auth';
 import { useStarknet } from './privy-starknet-provider';
@@ -9,11 +9,10 @@ import { contractAddress } from './env.ts';
 import { toast } from "react-toastify";
 
 function App() {
-  const [count, setCount] = useState(0)
+
   const { ready, authenticated, user, login, logout } = usePrivy();
   const {
     isInitializing,
-    address,
     balance,
     isDeployed,
     txPending,
